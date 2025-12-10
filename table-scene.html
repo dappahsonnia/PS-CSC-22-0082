@@ -1,0 +1,78 @@
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Table Scene</title>
+  <script src="https://aframe.io/releases/1.7.1/aframe.min.js"></script>
+</head>
+<body>
+<a-scene>
+
+  <!-- Ground -->
+  <a-plane position="0 0 0" rotation="-90 0 0" width="50" height="80" color="#3BAF29"></a-plane>
+
+  <!-- ========================= -->
+  <!-- TABLE (Brown Wood) -->
+  <!-- ========================= -->
+  <a-box position="0 1 0" width="2" depth="1.2" height="0.1" color="#8B5A2B"></a-box>
+
+  <!-- Table Legs -->
+  <a-box position="-0.9 0.5 -0.5" width="0.1" depth="0.1" height="1" color="#8B5A2B"></a-box>
+  <a-box position="0.9 0.5 -0.5" width="0.1" depth="0.1" height="1" color="#8B5A2B"></a-box>
+  <a-box position="-0.9 0.5 0.5" width="0.1" depth="0.1" height="1" color="#8B5A2B"></a-box>
+  <a-box position="0.9 0.5 0.5" width="0.1" depth="0.1" height="1" color="#8B5A2B"></a-box>
+
+  <!-- ========================= -->
+  <!-- LEFT CHAIR (Facing Right) -->
+  <!-- ========================= -->
+  <a-entity position="-2 0 0" rotation="0 90 0">
+    <a-box position="0 0.55 0" width="0.8" depth="0.8" height="0.12" color="#6B4423"></a-box>
+    <a-box position="0 1 -0.35" width="0.8" depth="0.1" height="0.9" color="#6B4423"></a-box>
+
+    <a-box position="-0.35 0.25 -0.35" width="0.1" depth="0.1" height="0.5" color="#4E2F1A"></a-box>
+    <a-box position="0.35 0.25 -0.35" width="0.1" depth="0.1" height="0.5" color="#4E2F1A"></a-box>
+    <a-box position="-0.35 0.25 0.35" width="0.1" depth="0.1" height="0.5" color="#4E2F1A"></a-box>
+    <a-box position="0.35 0.25 0.35" width="0.1" depth="0.1" height="0.5" color="#4E2F1A"></a-box>
+  </a-entity>
+
+  <!-- ========================= -->
+  <!-- RIGHT CHAIR (Facing Left) -->
+  <!-- ========================= -->
+  <a-entity position="2 0 0" rotation="0 -90 0">
+    <a-box position="0 0.55 0" width="0.8" depth="0.8" height="0.12" color="#6B4423"></a-box>
+    <a-box position="0 1 -0.35" width="0.8" depth="0.1" height="0.9" color="#6B4423"></a-box>
+
+    <a-box position="-0.35 0.25 -0.35" width="0.1" depth="0.1" height="0.5" color="#4E2F1A"></a-box>
+    <a-box position="0.35 0.25 -0.35" width="0.1" depth="0.1" height="0.5" color="#4E2F1A"></a-box>
+    <a-box position="-0.35 0.25 0.35" width="0.1" depth="0.1" height="0.5" color="#4E2F1A"></a-box>
+    <a-box position="0.35 0.25 0.35" width="0.1" depth="0.1" height="0.5" color="#4E2F1A"></a-box>
+  </a-entity>
+
+  <!-- ========================= -->
+  <!-- ITEMS ON TABLE -->
+  <!-- ========================= -->
+
+  <!-- Milo Tin -->
+  <a-cylinder position="-0.4 1.15 0" radius="0.15" height="0.35" color="#006400"></a-cylinder>
+
+  <!-- Milk Tin -->
+  <a-cylinder position="0 1.15 0" radius="0.15" height="0.35" color="#FFD700"></a-cylinder>
+
+  <!-- Purple Cup 1 -->
+  <a-cylinder position="0.45 1.10 -0.2" radius="0.12" height="0.35" color="#800080"></a-cylinder>
+
+  <!-- Purple Cup 2 -->
+  <a-cylinder position="0.45 1.10 0.2" radius="0.12" height="0.35" color="#800080"></a-cylinder>
+
+  <!-- ========================= -->
+  <!-- BIG FAT CLOUD -->
+  <!-- ========================= -->
+  
+
+  <!-- Camera -->
+  <a-entity camera position="0 1.6 6" look-controls wasd-controls></a-entity>
+
+  <a-sky color="#87CEEB"></a-sky>
+
+</a-scene>
+</body>
+</html>
